@@ -52,16 +52,12 @@
 
 <table>
 <tr>
-<td width="38%" align="center" valign="middle">
+<td width="40%" align="center" valign="middle">
 
-<br/>
-
-<img src="art/profile-photo.png" width="220" alt="Manmathan S — Profile Photo"/>
-
-<br/><br/>
+<img src="art/profile-photo.png" width="270" alt="Manmathan S — Profile Photo"/>
 
 </td>
-<td width="62%" valign="top">
+<td width="60%" valign="top">
 
 <br/>
 
