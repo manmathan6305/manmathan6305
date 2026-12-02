@@ -61,7 +61,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/manmathan6305">
+  <a href="./data/contributions.json">
     <img src="https://ghchart.rshah.org/22D3EE/manmathan6305" width="100%" alt="Contribution Activity Graph"/>
   </a>
 </p>
