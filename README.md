@@ -94,7 +94,7 @@
 </p>
 
 <p align="center">
-  <a href="./data/contributions.json"><img src="https://ghchart.rshah.org/22D3EE/manmathan6305" width="100%" alt="Contribution Activity Graph"/></a>
+  <a href="./data/contributions.json"><img src="https://ghchart.rshah.org/manmathan6305" width="100%" alt="Contribution Activity Graph"/></a>
 </p>
 
 <br/>
